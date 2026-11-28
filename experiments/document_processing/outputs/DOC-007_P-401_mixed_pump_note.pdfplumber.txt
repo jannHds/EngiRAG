@@ -1,0 +1,14 @@
+
+--- PDF page index 0 ---
+
+Transfer Pump P-401 Mixed Document Note
+Synthetic sample created for EngiRAG Sprint 1. Document ID: DOC-007. Version: Rev. A.
+1 Digital Page
+Pump P-401 rated flow is 12.0 m3/h and rated head is 18.0 m. The next PDF page is a scanned image
+page and has no embedded text.
+EngiRAG synthetic Sprint 1 sample - not for operational use Printed page 1
+
+--- PDF page index 1 ---
+
+Scanned page image follows. OCR is required for this page.
+EngiRAG synthetic Sprint 1 sample - not for operational use Printed page 2

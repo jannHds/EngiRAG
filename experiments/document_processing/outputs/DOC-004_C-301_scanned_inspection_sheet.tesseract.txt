@@ -1,0 +1,12 @@
+Compressor C-301 Inspection Sheet
+Document ID: DOC-004
+
+Measured discharge pressure: 12.4 bar
+
+Measured discharge temperature: 88.0 degC
+
+Oil pressure: 3.2 bar
+
+Vibration reading: 5.1 mm/s
+
+Inspector note: synthetic scanned page for Sprint 1 OCR test

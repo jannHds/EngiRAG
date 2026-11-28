@@ -1,0 +1,125 @@
+[
+  {
+    "evidence_id": "8d7d6d5c-7a84-582e-b135-ed827d20278d",
+    "source": {
+      "document_id": "be100ec3-a830-557b-ac90-52e3ddd14212",
+      "document_version_id": "3e2068f4-a8b2-520e-8b38-d9699e472ea6",
+      "visibility_scope": "SHARED",
+      "owner_id": null,
+      "conversation_id": null
+    },
+    "content_revision_id": "89a4ec40-3872-5634-b6ef-c3f5e5fb2a53",
+    "content": "This specification defines the test operating limits for centrifugal pump P-101 in the cooling-water test loop. P-101 shall operate at a rated flow of 45.0 m3/h and a rated head of 32.5 m. The maximum casing pressure is 10.0 bar at 80.0 degC.",
+    "page_number": 2,
+    "section_reference": "1 Scope",
+    "evidence_type": "TEXT",
+    "language": "en",
+    "heading_hierarchy": [
+      "Centrifugal Pump P-101 Specification",
+      "1 Scope"
+    ],
+    "engineering_facts": [
+      {
+        "equipment_identifier": "P-101",
+        "parameter_name": "Rated flow",
+        "value_text": "45.0",
+        "unit": "m3/h",
+        "header_hierarchy": [],
+        "source_cell_range": null
+      },
+      {
+        "equipment_identifier": "P-101",
+        "parameter_name": "Rated head",
+        "value_text": "32.5",
+        "unit": "m",
+        "header_hierarchy": [],
+        "source_cell_range": null
+      },
+      {
+        "equipment_identifier": "P-101",
+        "parameter_name": "Maximum casing pressure",
+        "value_text": "10.0",
+        "unit": "bar",
+        "header_hierarchy": [],
+        "source_cell_range": null
+      }
+    ],
+    "source_locations": [
+      {
+        "pdf_page_index": 1,
+        "printed_page_label": "1",
+        "section_reference": "1 Scope",
+        "table_reference": null,
+        "row_reference": null,
+        "column_reference": null,
+        "cell_range": null,
+        "heading_hierarchy": [
+          "Centrifugal Pump P-101 Specification",
+          "1 Scope"
+        ]
+      }
+    ],
+    "extraction_method": "Docling 2.154.0",
+    "extraction_confidence": null,
+    "extraction_issue_location": null,
+    "validation_status": "PENDING",
+    "previous_evidence_id": null
+  },
+  {
+    "evidence_id": "afdb7670-1249-513b-859e-aa6cf49480f1",
+    "source": {
+      "document_id": "be100ec3-a830-557b-ac90-52e3ddd14212",
+      "document_version_id": "3e2068f4-a8b2-520e-8b38-d9699e472ea6",
+      "visibility_scope": "SHARED",
+      "owner_id": null,
+      "conversation_id": null
+    },
+    "content_revision_id": "89a4ec40-3872-5634-b6ef-c3f5e5fb2a53",
+    "content": "P-101 | Rated flow | 45.0 | m3/h",
+    "page_number": 3,
+    "section_reference": "3 Technical Data",
+    "evidence_type": "TABLE",
+    "language": "en",
+    "heading_hierarchy": [
+      "Centrifugal Pump P-101 Specification",
+      "3 Technical Data",
+      "Table 1 - P-101 operating data"
+    ],
+    "engineering_facts": [
+      {
+        "equipment_identifier": "P-101",
+        "parameter_name": "Rated flow",
+        "value_text": "45.0",
+        "unit": "m3/h",
+        "header_hierarchy": [
+          "Operating Data",
+          "Parameter",
+          "Value",
+          "Unit"
+        ],
+        "source_cell_range": "A3:D3"
+      }
+    ],
+    "source_locations": [
+      {
+        "pdf_page_index": 2,
+        "printed_page_label": "2",
+        "section_reference": "3 Technical Data",
+        "table_reference": "Table 1 - P-101 operating data",
+        "row_reference": "Data row 1 (Rated flow)",
+        "column_reference": "Operating Data: Parameter / Value / Unit",
+        "cell_range": "A3:F3",
+        "heading_hierarchy": [
+          "Centrifugal Pump P-101 Specification",
+          "3 Technical Data",
+          "Table 1 - P-101 operating data"
+        ]
+      }
+    ],
+    "extraction_method": "Docling 2.154.0",
+    "extraction_confidence": null,
+    "extraction_issue_location": null,
+    "validation_status": "PENDING",
+    "previous_evidence_id": null
+  }
+]
