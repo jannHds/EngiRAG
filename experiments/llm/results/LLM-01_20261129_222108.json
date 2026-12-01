@@ -1,0 +1,29 @@
+{
+    "test_id": "LLM-01",
+    "timestamp": "2026-11-29T22:21:08.145123+00:00",
+    "model": "qwen3:4b",
+    "language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence: Pump P-101 has a maximum operating pressure of 10 bar.\nQuestion: What is the maximum operating pressure of Pump P-101?\nAnswer in English and preserve the numerical value and unit.",
+        "stream": false,
+        "think": false,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 256
+        }
+    },
+    "expected_answer": "10 bar",
+    "actual_answer": "Okay, the user has given me a specific engineering evidence and a question about pump pressure. Let me break this down carefully.\n\nFirst, the evidence states clearly: \"Pump P-101 has a maximum operating pressure of 10 bar.\" That's straightforward. The question is asking for the maximum operating pressure of Pump P-101, which directly matches the evidence provided.\n\nHmm, the user wants the answer in English with exact numerical value and unit. No extra fluff. I recall that in engineering contexts, \"bar\" is a standard unit of pressure, and 10 bar is already a precise value here. \n\nI should check if there's any trick here. The evidence says \"maximum operating pressure\" and the question asks for the same thing - so no need to interpret or add anything. The answer must be exactly \"10 bar\" as stated. \n\nThe user seems to be testing precise information retrieval - probably an engineer or student verifying data accuracy. They specified \"use only the following engineering evidence\" so I mustn't introduce external knowledge. \n\n*Double-checking units*: Yes, bar is correct (not psi or atm). The number 10 is exact per evidence. No conversion needed. \n\nFinal answer should be clean",
+    "completed": true,
+    "done_reason": "length",
+    "wall_time_seconds": 28.791,
+    "total_duration_seconds": 26.6899703,
+    "load_duration_seconds": 8.7684317,
+    "prompt_tokens": 63,
+    "generated_tokens": 256,
+    "generation_duration_seconds": 17.131133999,
+    "tokens_per_second": 14.94
+}

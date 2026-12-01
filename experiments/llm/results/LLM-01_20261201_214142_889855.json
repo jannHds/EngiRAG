@@ -1,0 +1,162 @@
+{
+    "test_id": "LLM-01",
+    "test_name": "Grounded English Generation",
+    "started_at": "2026-12-01T21:41:15.419691+00:00",
+    "model": "qwen3:4b",
+    "recorded_model_id": "359d7dd4bcda",
+    "language": "en",
+    "evidence_language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence: Pump P-101 has a maximum operating pressure of 10 bar.\nQuestion: What is the maximum operating pressure of Pump P-101?\nReturn the final answer in one short English sentence. Preserve the numerical value and unit.",
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "expected_answer": "10 bar",
+    "expected_behavior": "Return the supported pressure and equipment identifier.",
+    "actual_answer": "The maximum operating pressure of Pump P-101 is 10 bar.",
+    "thinking": "Okay, the user wants me to answer a question about Pump P-101's maximum operating pressure using only the provided engineering evidence. Let me check what evidence they gave.\n\nThe evidence states: \"Pump P-101 has a maximum operating pressure of 10 bar.\" That's very clear and direct. \n\nThe question is straightforward: \"What is the maximum operating pressure of Pump P-11?\" Wait, no - looking back, it says P-101 in the question. That's consistent with the evidence. \n\nI need to return the answer in one short English sentence with the exact numerical value and unit. The evidence already gives \"10 bar\" so I shouldn't add anything. \n\nThe user specified to use only the given evidence, so I won't introduce any other information. Just need to state it plainly. \n\nHmm, the user also said \"Preserve the numerical value and unit\" - so I must keep it as \"10 bar\" without changing. \n\nI'll craft a simple sentence: \"The maximum operating pressure of Pump P-101 is 10 bar.\" \n\nLet me double-check: \n- Uses only the given evidence? Yes. \n- One short sentence? Yes. \n- Preserves \"10 bar\"? Yes. \n- Correct pump name? P-101 matches. \n\nThis should be perfect. No extra fluff, just the facts from the evidence.\n",
+    "completed": true,
+    "done_reason": "stop",
+    "error": null,
+    "review_status": "PENDING",
+    "total_duration_seconds": 24.6716043,
+    "load_duration_seconds": 2.3048006,
+    "prompt_tokens": 69,
+    "prompt_eval_duration_seconds": 0.661298,
+    "generated_tokens": 317,
+    "generation_duration_seconds": 21.70079,
+    "tokens_per_second": 14.61,
+    "wall_time_seconds": 26.708,
+    "resource_monitoring": {
+        "sampling_interval_seconds": 1.0,
+        "sample_count": 11,
+        "actual_mean_sampling_interval_seconds": 2.414,
+        "baseline": {
+            "elapsed_seconds": 0.759,
+            "system_ram_used_gib": 14.724,
+            "system_ram_available_gib": 16.775,
+            "system_ram_percent": 46.7,
+            "system_cpu_percent": 12.4,
+            "ollama_process_rss_mib": 42.41,
+            "ollama_process_count": 2
+        },
+        "summary": {
+            "total_system_ram_gib": 31.499,
+            "baseline_system_ram_used_gib": 14.724,
+            "peak_observed_system_ram_used_gib": 17.495,
+            "system_ram_increase_gib": 2.771,
+            "average_system_cpu_percent": 48.95,
+            "peak_observed_system_cpu_percent": 58.8,
+            "peak_observed_ollama_rss_mib": 3079.21
+        },
+        "samples": [
+            {
+                "elapsed_seconds": 2.742,
+                "system_ram_used_gib": 14.773,
+                "system_ram_available_gib": 16.726,
+                "system_ram_percent": 46.9,
+                "system_cpu_percent": 18.8,
+                "ollama_process_rss_mib": 42.41,
+                "ollama_process_count": 2
+            },
+            {
+                "elapsed_seconds": 4.749,
+                "system_ram_used_gib": 15.501,
+                "system_ram_available_gib": 15.998,
+                "system_ram_percent": 49.2,
+                "system_cpu_percent": 16.7,
+                "ollama_process_rss_mib": 3060.02,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 7.275,
+                "system_ram_used_gib": 17.495,
+                "system_ram_available_gib": 14.004,
+                "system_ram_percent": 55.5,
+                "system_cpu_percent": 54.8,
+                "ollama_process_rss_mib": 3079.1,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 9.83,
+                "system_ram_used_gib": 17.443,
+                "system_ram_available_gib": 14.056,
+                "system_ram_percent": 55.4,
+                "system_cpu_percent": 55.9,
+                "ollama_process_rss_mib": 3079.12,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 12.386,
+                "system_ram_used_gib": 17.397,
+                "system_ram_available_gib": 14.102,
+                "system_ram_percent": 55.2,
+                "system_cpu_percent": 55.4,
+                "ollama_process_rss_mib": 3079.14,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 15.121,
+                "system_ram_used_gib": 17.286,
+                "system_ram_available_gib": 14.213,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 58.8,
+                "ollama_process_rss_mib": 3079.14,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 17.753,
+                "system_ram_used_gib": 17.275,
+                "system_ram_available_gib": 14.224,
+                "system_ram_percent": 54.8,
+                "system_cpu_percent": 56.1,
+                "ollama_process_rss_mib": 3079.17,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 20.258,
+                "system_ram_used_gib": 17.299,
+                "system_ram_available_gib": 14.2,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 55.1,
+                "ollama_process_rss_mib": 3079.18,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 22.391,
+                "system_ram_used_gib": 17.337,
+                "system_ram_available_gib": 14.162,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 58.0,
+                "ollama_process_rss_mib": 3079.18,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 24.621,
+                "system_ram_used_gib": 17.33,
+                "system_ram_available_gib": 14.169,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 55.0,
+                "ollama_process_rss_mib": 3079.2,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 26.881,
+                "system_ram_used_gib": 17.337,
+                "system_ram_available_gib": 14.162,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 53.8,
+                "ollama_process_rss_mib": 3079.21,
+                "ollama_process_count": 3
+            }
+        ]
+    },
+    "timestamp": "2026-12-01T21:41:42.889855+00:00"
+}

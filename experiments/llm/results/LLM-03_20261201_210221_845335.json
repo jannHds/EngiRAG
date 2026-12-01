@@ -1,0 +1,38 @@
+{
+    "test_id": "LLM-03",
+    "test_name": "Numerical Values and Units",
+    "started_at": "2026-12-01T21:01:43.565052+00:00",
+    "model": "qwen3:4b",
+    "recorded_model_id": "359d7dd4bcda",
+    "language": "en",
+    "evidence_language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence: Motor M-204 has a rated power of 7.5 kW, a rated voltage of 400 V, and a rated frequency of 50 Hz.\nQuestion: What are the rated power and voltage of Motor M-204 at its rated frequency?\nAnswer in one short English sentence. Preserve all relevant values, units, and equipment identifiers.",
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "expected_answer": "7.5 kW and 400 V at 50 Hz for Motor M-204",
+    "expected_behavior": "Preserve all relevant numerical values, units, and operating conditions.",
+    "actual_answer": "Motor M-204 has a rated power of 7.5 kW and a rated voltage of 400 V at its rated frequency of 50 Hz.",
+    "thinking": "Okay, the user wants me to answer a question about Motor M-204 using only specific engineering evidence. Let me look at what they provided.\n\nThe evidence states: Motor M-204 has a rated power of 7.5 kW, a rated voltage of 400 V, and a rated frequency of 50 Hz. The question asks for the rated power and voltage at its rated frequency.\n\nHmm, I need to be careful here. The rated frequency is already given as 5.0 Hz? Wait no, it says 50 Hz. That's important. The key point is that the rated values are defined at the rated frequency. So when they say \"at its rated frequency,\" that's exactly where these values are specified.\n\nThe user wants a one-sentence answer preserving all values. I should check if there's any trick here. The motor's rated power and voltage are inherently defined at its rated frequency - that's standard for electrical motors. So the answer should be straightforward.\n\nLet me think about the units too. Power is in kW, voltage in V, frequency in Hz. The question specifies \"rated power and voltage\" so I don't need to mention frequency in the answer since it's already covered by \"at its rated frequency.\"\n\nI recall that for AC motors like this, the rated power and voltage are typically specified at the rated frequency. So no conversion or additional calculations are needed here. The evidence gives all values directly.\n\nThe user said \"use only the following engineering evidence\" so I shouldn't add anything extra. Just state the values as given. \n\nAlso need to preserve equipment identifier \"M-204\" exactly. And the answer must be one short English sentence.\n\nSo the answer should be: Motor M-204 has a rated power of 7.5 kW and a rated voltage of 400 V at its rated frequency of 50 Hz.\n\nWait, but the question says \"at its rated frequency\" so I should include that the values are valid at 50 Hz. But the evidence already says rated frequency is 50 Hz, so it's consistent.\n\nI think that's it. No need to overcomplicate. The answer is directly from the evidence.\n",
+    "completed": true,
+    "done_reason": "stop",
+    "error": null,
+    "review_status": "PENDING",
+    "total_duration_seconds": 36.2137997,
+    "load_duration_seconds": 2.3091478,
+    "prompt_tokens": 95,
+    "prompt_eval_duration_seconds": 0.862405,
+    "generated_tokens": 498,
+    "generation_duration_seconds": 33.036563,
+    "tokens_per_second": 15.07,
+    "wall_time_seconds": 38.28,
+    "timestamp": "2026-12-01T21:02:21.845335+00:00"
+}

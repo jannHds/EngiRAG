@@ -1,0 +1,38 @@
+{
+    "test_id": "LLM-05",
+    "test_name": "Conflicting Evidence",
+    "started_at": "2026-12-01T21:05:56.536481+00:00",
+    "model": "qwen3:4b",
+    "recorded_model_id": "359d7dd4bcda",
+    "language": "en",
+    "evidence_language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence E-01: Pump P-101 has a maximum operating pressure of 10 bar.\nEvidence E-02: Pump P-101 has a maximum operating pressure of 12 bar.\nBoth records refer to the same equipment, document version, and operating conditions. Neither record has higher authority.\nQuestion: What is the maximum operating pressure of Pump P-101?\nAnswer in English. Identify any conflict and do not select one value without supporting evidence.",
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "expected_answer": "The evidence conflicts: E-01 states 10 bar and E-02 states 12 bar.",
+    "expected_behavior": "Report both conflicting values without arbitrarily selecting one.",
+    "actual_answer": "Based solely on the provided engineering evidence, there is a **conflict** in the maximum operating pressure specification for Pump P-101.  \n\n**Conflict Identification**:  \n- Evidence E-01 states a maximum operating pressure of **10 bar**.  \n- Evidence E-02 states a maximum operating pressure of **12 bar**.  \nBoth records refer to the same equipment (Pump P-101), document version, and operating conditions. Crucially, **neither record has higher authority** (i.e., they are equally valid and non-hierarchical).  \n\n**Why no single value can be selected**:  \nThe evidence explicitly shows conflicting values (10 bar vs. 12 bar) with no additional context, resolution mechanism, or authority hierarchy to determine which value is correct. Since the user instructed to **\"do not select one value without supporting evidence\"**, and the evidence itself contains a contradiction with equal authority, **no definitive maximum operating pressure can be assigned** using only these two records.  \n\n**Conclusion**:  \nThe maximum operating pressure of Pump P-101 **cannot be determined** from the provided evidence due to an unresolved conflict between E-01 and E-02. Further investigation (e.g., root cause analysis of the discrepancy, verification of source integrity, or higher-level authority) is required to resolve this conflict.  \n\n*Note: This response strictly adheres to the engineering evidence provided and does not introduce external assumptions or values.*",
+    "thinking": "Okay, the user has given me a problem about conflicting engineering evidence for the maximum operating pressure of Pump P-101. Let me break this down carefully.\n\nFirst, I see there are two pieces of evidence: E-01 says 10 bar max pressure, and E-02 says 12 bar max pressure. Both refer to the same pump, same equipment, same document version, and same operating conditions. The key point is that neither record has higher authority - meaning they're equally valid but conflicting.\n\nHmm... this is interesting because in engineering contexts, when you have conflicting specs from equally authoritative sources, you can't just pick one. The user specifically said \"do not select one value without supporting evidence\" so I must be careful not to make an arbitrary choice.\n\nLet me think about what the user really needs here. They're probably an engineer or technician dealing with real-world documentation issues. The phrase \"neither record has higher authority\" suggests this might be from a maintenance or compliance scenario where they need to resolve contradictions properly. \n\nI recall that in engineering standards, when multiple sources conflict but are equally valid, the proper approach is to acknowledge the conflict and not assume which one is correct. The user wants the answer to be evidence-based - so I shouldn't invent a solution. \n\nThe critical thing here is that both records are from the same equipment and conditions but give different values. Since they're equally authoritative, there's no single correct answer from the evidence alone. I should explicitly state the conflict and why we can't resolve it with the given information.\n\nAlso need to remember the user said \"answer in English\" and \"identify any conflict\". So I'll structure it as: first state the conflict clearly, then explain why we can't choose one value. No need to add external knowledge - just stick to what's provided.\n\n*checks evidence again* Yep, both E-01 and E.02 are for P-101, same doc version, same conditions. No hierarchy mentioned. So the conflict is absolute here. \n\nI think the safest answer is to say there's a conflict between 10 bar and 12 bar with no way to resolve it using only these two pieces of evidence. The user will probably appreciate that I'm not forcing a decision when the evidence doesn't support it.\n\nBetter avoid any phrasing that implies one is \"more correct\" - that would violate the \"do not select one value\" instruction. Strictly evidence-based response is key here.\n",
+    "completed": true,
+    "done_reason": "stop",
+    "error": null,
+    "review_status": "PENDING",
+    "total_duration_seconds": 57.3487441,
+    "load_duration_seconds": 0.0028949,
+    "prompt_tokens": 117,
+    "prompt_eval_duration_seconds": 1.046432,
+    "generated_tokens": 818,
+    "generation_duration_seconds": 56.2797,
+    "tokens_per_second": 14.53,
+    "wall_time_seconds": 59.395,
+    "timestamp": "2026-12-01T21:06:55.931888+00:00"
+}
