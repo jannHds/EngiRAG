@@ -245,3 +245,5 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+# Sprint 1 experiment environment (local only)
+.venv-exp/

@@ -167,11 +167,13 @@ Fields:
 - heading_hierarchy: JSON, Nullable
 - extraction_method: VARCHAR, Nullable
 - extraction_confidence: FLOAT, Nullable
+- extraction_issue_location: VARCHAR, Nullable
 - validation_status: ENUM (PENDING, NEEDS_REVIEW, APPROVED, REJECTED)
 - previous_evidence_id: UUID, Nullable
 
 Rules:
 - Extraction confidence, when provided, must be between 0 and 1.
+- extraction_issue_location records where an extraction problem was found (for example a page, table or cell reference). It is null when no issue is recorded.
 - Evidence IDs remain stable within an unchanged ContentRevision.
 - Corrected evidence in a new revision may reference earlier evidence for traceability.
 - Only approved and traceable evidence is eligible for active retrieval.
@@ -188,9 +190,11 @@ Fields:
 - value_text: VARCHAR
 - unit: VARCHAR, Nullable
 - header_hierarchy: JSON, Nullable
+- source_cell_range: VARCHAR, Nullable
 
 Rules:
 - One EvidenceUnit may contain multiple EngineeringFacts.
+- EngineeringFact.source_cell_range identifies the table cells that hold this fact (equipment, parameter, value and unit). It is narrower than SourceLocation.cell_range, which identifies the source range of the whole EvidenceUnit.
 - Equipment, parameter, value and unit relationships must be preserved.
 - Original values and units must not be silently changed during extraction.
 
