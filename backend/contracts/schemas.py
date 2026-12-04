@@ -141,6 +141,22 @@ class EvidenceRecord(StrictModel):
 
 
 class AuthorizedRetrievalRequest(StrictModel):
+    """
+    Internal backend-generated retrieval contract.
+
+    This contract must be constructed only after:
+    - Authenticating the requesting user.
+    - Verifying ownership of the conversation.
+    - Resolving eligible shared document versions.
+    - Resolving private attachments for the current conversation.
+    - Applying document publication and access restrictions.
+
+    Client-provided user IDs, conversation IDs, and authorized
+    document version IDs must never be trusted as authorization.
+
+    Validation of this schema does not replace backend
+    permission checks.
+    """
     question: str = Field(min_length=1)
     requester_user_id: int = Field(gt=0)
     conversation_id: UUID
