@@ -422,14 +422,11 @@ Enforcement:
 - Use backend authorization and transactional validation
   for relationships involving multiple tables.
 
-
 ### 4. Document Version Integrity
 
 - DocumentVersion.document_id is required.
-- The pair (document_id, version_number) must be unique.
+- The pair (document_id, version_label) must be unique.
 - ContentRevision.document_version_id is required.
-- The pair (document_version_id, revision_number)
-  must be unique.
 
 Rules:
 - Source versions must remain traceable.
@@ -437,7 +434,6 @@ Rules:
 - New versions must not automatically become active.
 - Historical references must remain resolvable
   according to retention policies.
-
 
 ### 5. Evidence Integrity
 
