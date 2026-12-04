@@ -297,6 +297,7 @@ Rules:
 Purpose: Connects an answer message to supporting evidence.
 
 Fields:
+
 - id: UUID, Primary Key
 - message_id: UUID, Foreign Key -> Message.id
 - evidence_unit_id: UUID, Foreign Key -> EvidenceUnit.id
@@ -304,10 +305,35 @@ Fields:
 - answer_end_offset: INTEGER, Nullable
 
 Rules:
+
 - A citation must reference existing, authorized evidence.
 - The source document version and content revision must remain traceable.
 - Citation references must be verified before being presented to users.
-- Claim-level citation requirements remain subject to M5 review.
+- Multiple citation references may support the same answer span using different EvidenceUnits.
+- A separate claim_id is not required in the initial design.
+
+Answer Offset Convention:
+
+- Offsets use zero-based Python Unicode string indexing.
+- The start offset is inclusive, and the end offset is exclusive.
+- Offsets refer to the final answer stored in Message.content.
+- Both offsets must be provided together or both remain null.
+- When provided, offsets must satisfy `0 <= start_offset < end_offset <= answer_length`.
+- Claim-level citations require valid answer offsets.
+- Offsets must be validated before citation persistence.
+
+Source Metadata Resolution:
+
+- Human-readable document version labels must be resolved using the referenced DocumentVersion identifier.
+- Source metadata must be obtained through authorized M1 module interfaces.
+- Citation resolution must preserve document identity, version, content revision, and source location.
+- Access permissions must be revalidated before source metadata is disclosed.
+
+Implementation Status:
+
+- The existing logical citation structure is retained.
+- Detailed AnswerResult contracts and citation validation will be implemented during subsequent M5 development tasks.
+- Offset conventions and metadata resolution remain subject to final M5 alignment.
 
 ### 16. PublicationRecord
 
