@@ -48,6 +48,13 @@ Fields:
 - is_staff: BOOLEAN
 - date_joined: DATETIME
 
+Authentication Design Decision:
+- The initial authentication identifier is username.
+- Email is stored as user information but is not the primary login identifier.
+- Django's AbstractUser and authentication system are retained.
+- The frontend login form must follow the selected authentication identifier.
+- Email-based authentication may be considered later if requirements change.
+
 Implementation:
 - Custom User Model based on AbstractUser.
 - Django Groups and Permissions manage roles.
