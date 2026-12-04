@@ -383,6 +383,14 @@ Rules:
   designated conversations.
 - No automatic private-to-shared publication is allowed.
 
+Additional Privacy Rules:
+- Each ChatAttachment belongs to exactly one Conversation.
+- A private document is restricted to its designated conversation and owner.
+- The same private document must not be linked to another conversation without an explicitly authorized operation.
+- Files uploaded through normal chat remain PRIVATE_CONVERSATION, including files uploaded by administrators.
+- Administrative privileges do not automatically convert private attachments into shared documents.
+- SHARED documents must be registered and published through an explicit, authorized administrative workflow.
+
 Enforcement:
 - Use database constraints for same-row validity.
 - Use backend authorization and transactional validation
