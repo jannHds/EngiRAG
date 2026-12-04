@@ -1,0 +1,29 @@
+{
+    "test_id": "LLM-01",
+    "timestamp": "2026-11-29T22:27:51.190947+00:00",
+    "model": "qwen3:4b",
+    "language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "/no_think\nUse only the following engineering evidence.\nEvidence: Pump P-101 has a maximum operating pressure of 10 bar.\nQuestion: What is the maximum operating pressure of Pump P-101?\nReturn only the final answer in one short English sentence. Preserve the numerical value and unit. Do not include reasoning or explanations.",
+        "stream": false,
+        "think": false,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 256
+        }
+    },
+    "expected_answer": "10 bar",
+    "actual_answer": "Okay, the user has given me a specific instruction to use only the engineering evidence provided. The evidence states: \"Pump P-101 has a maximum operating pressure of 10 bar.\" The question is straightforward: \"What is the maximum operating pressure of Pump P-1:101?\"\n\nI need to return only the final answer in one short English sentence. The answer must preserve the numerical value and unit exactly as given in the evidence. No reasoning or explanations allowed—just the answer.\n\nThe evidence clearly says \"10 bar\", so I'll use that. I should make sure the unit is written as \"bar\" (not \"bar\" with a space or anything else). The pump name is P-101, but the question asks for the pressure, so I don't need to repeat the pump name in the answer.\n\nThe user emphasized \"no_think\" which probably means no additional thinking—just output the answer directly. Also, the instruction says to preserve the numerical value and unit, so I'll write \"10 bar\" without any extra words.\n\nI'll craft the sentence as: \"The maximum operating pressure of Pump P-101 is 10 bar.\" But wait, the user said \"Return only",
+    "completed": true,
+    "done_reason": "length",
+    "wall_time_seconds": 20.87,
+    "total_duration_seconds": 18.7867702,
+    "load_duration_seconds": 0.0135994,
+    "prompt_tokens": 81,
+    "generated_tokens": 256,
+    "generation_duration_seconds": 17.613273,
+    "tokens_per_second": 14.53
+}

@@ -1,0 +1,30 @@
+{
+    "test_id": "LLM-02",
+    "timestamp": "2026-12-01T20:49:21.473210+00:00",
+    "model": "qwen3:4b",
+    "language": "ar",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence: Pump P-101 has a maximum operating pressure of 10 bar.\nQuestion: ما أقصى ضغط تشغيل للمضخة P-101؟\nAnswer in Arabic in one short sentence. Preserve the equipment identifier, numerical value, and unit exactly.",
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "expected_answer": "10 bar",
+    "actual_answer": "أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.",
+    "thinking": "Okay, let's tackle this problem. So, the user wants me to answer the question in Arabic, using only the given engineering evidence. The evidence says that Pump P-101 has a maximum operating pressure of 10 bar. The question is asking for the maximum operating pressure of Pump P-101.\n\nFirst, I need to make sure I understand the question correctly. The question is in Arabic: \"ما أقصى ضغط تشغيل للمضخة P-101؟\" which translates to \"What is the maximum operating pressure of pump P-101?\" So, the answer should be the maximum operating pressure, which according to the evidence is 10 bar.\n\nThe instructions say to answer in Arabic in one short sentence. Also, preserve the equipment identifier (P-101), numerical value (10), and unit (bar) exactly. So I need to construct a sentence in Arabic that states the maximum operating pressure of P-101 is 10 bar.\n\nLet me think about the correct Arabic terms. \"Maximum operating pressure\" would be \"الضغط الأقصى للتشغيل\" or maybe \"الضغط الأقصى التشغيلي\". Wait, in technical terms, \"maximum operating pressure\" is often translated as \"الضغط الأقصى للتشغيل\" or \"الضغط التشغيلي الأقصى\". Let me check.\n\nIn Arabic engineering terms, \"maximum operating pressure\" for a pump is typically \"الضغط الأقصى التشغيلي\". So the structure would be: \"ما أقصى ضغط تشغيل للمضخة P-101؟\" translates to \"What is the maximum operating pressure of pump P-101?\" So the answer should be a sentence that says the maximum operating pressure is 10 bar.\n\nSo the answer in Arabic would be: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nWait, but the unit here is \"bar\" which in Arabic is \"بار\". The evidence says \"10 bar\", so the unit should be written as \"بار\" (since in Arabic, units are often written with the Arabic script for the unit names). Let me confirm.\n\nIn Arabic technical contexts, the unit \"bar\" is transliterated as \"بار\". For example, \"10 بار\" for 10 bar. So the answer should be \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user says to preserve the equipment identifier, numerical value, and unit exactly. So the equipment identifier is P-101, numerical value is 10, unit is bar (which in Arabic is \"بار\").\n\nWait, the original evidence says \"maximum operating pressure of 10 bar\". So the answer should be exactly that. Let me check the sentence structure.\n\nThe question is asking for the maximum operating pressure, so the answer is a statement that it's 10 bar. In Arabic, the sentence structure would be: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user wants it in one short sentence. Let me make sure it's correct.\n\nAlternatively, maybe it's \"الضغط الأقصى التشغيلي للمضخة P-101 هو 10 بار.\" But the question uses \"أقصى ضغط تشغيل\" which is \"maximum operating pressure\". So the answer should use the same terms.\n\nWait, the question is phrased as \"ما أقصى ضغط تشغيل للمضخة P-101؟\" which translates to \"What is the maximum operating pressure of pump P-101?\" So the answer in Arabic would be a sentence that states the value.\n\nIn Arabic, the answer would be: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user says to preserve the equipment identifier, numerical value, and unit exactly. So P-101 remains as is, 10 is the number, and bar is \"بار\".\n\nWait, the original evidence says \"10 bar\", so in Arabic, it's written as \"10 بار\". So the answer should be exactly that.\n\nLet me check if there's a more precise way. For example, in some contexts, they might use \"الضغط الأقصى للتشغيل\" but the question uses \"أقصى ضغط تشغيل\", so the answer should mirror that.\n\nSo the answer sentence is: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user says \"one short sentence\". Let me check the length. That's a bit long, but it's the correct structure.\n\nAlternatively, maybe it's \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\" Yes, that's correct.\n\nWait, the user says \"Preserve the equipment identifier, numerical value, and unit exactly.\" So the equipment identifier is P-101, numerical value is 10, unit is bar (written as \"بار\" in Arabic). So the answer should be exactly that.\n\nI think that's it. Let me write it in Arabic.\n\nSo the answer is: أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\n\nBut let me check if the unit is written with a space or not. In Arabic, numbers and units are usually written with a space between the number and the unit. So \"10 بار\" is correct.\n\nYes, that should be the answer.\n",
+    "completed": true,
+    "done_reason": "stop",
+    "wall_time_seconds": 96.771,
+    "total_duration_seconds": 94.6982906,
+    "load_duration_seconds": 2.5625032,
+    "prompt_tokens": 79,
+    "generated_tokens": 1245,
+    "generation_duration_seconds": 91.363396,
+    "tokens_per_second": 13.63
+}

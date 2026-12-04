@@ -1,0 +1,30 @@
+{
+    "test_id": "LLM-01",
+    "timestamp": "2026-12-01T19:30:01.215506+00:00",
+    "model": "qwen3:4b",
+    "language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence: Pump P-101 has a maximum operating pressure of 10 bar.\nQuestion: What is the maximum operating pressure of Pump P-101?\nReturn the final answer in one short English sentence. Preserve the numerical value and unit.",
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "expected_answer": "10 bar",
+    "actual_answer": "The maximum operating pressure of Pump P-101 is 10 bar.",
+    "thinking": "Okay, the user wants me to answer a question about Pump P-101's maximum operating pressure using only the provided engineering evidence. Let me check what evidence they gave.\n\nThe evidence states: \"Pump P-101 has a maximum operating pressure of 10 bar.\" That's very clear and direct. \n\nThe question is straightforward: \"What is the maximum operating pressure of Pump P-11?\" Wait, no - looking back, it says P-101 in the question. That's consistent with the evidence. \n\nI need to return the answer in one short English sentence with the exact numerical value and unit. The evidence already gives \"10 bar\" so I shouldn't add anything. \n\nThe user specified to use only the given evidence, so I won't introduce any other information. Just need to state it plainly. \n\nHmm, the user also said \"Preserve the numerical value and unit\" - so I must keep it as \"10 bar\" without changing. \n\nI'll craft a simple sentence: \"The maximum operating pressure of Pump P-101 is 10 bar.\" \n\nLet me double-check: \n- Uses only the given evidence? Yes. \n- One short sentence? Yes. \n- Preserves \"10 bar\"? Yes. \n- Correct pump name? P-101 matches. \n\nThis should be perfect. No extra fluff, just the facts from the evidence.\n",
+    "completed": true,
+    "done_reason": "stop",
+    "wall_time_seconds": 27.28,
+    "total_duration_seconds": 25.205692,
+    "load_duration_seconds": 4.131852,
+    "prompt_tokens": 69,
+    "generated_tokens": 317,
+    "generation_duration_seconds": 20.422854,
+    "tokens_per_second": 15.52
+}

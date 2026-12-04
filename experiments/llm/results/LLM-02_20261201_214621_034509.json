@@ -1,0 +1,441 @@
+{
+    "test_id": "LLM-02",
+    "test_name": "Cross-language Arabic Generation",
+    "started_at": "2026-12-01T21:44:43.850702+00:00",
+    "model": "qwen3:4b",
+    "recorded_model_id": "359d7dd4bcda",
+    "language": "ar",
+    "evidence_language": "en",
+    "configuration": {
+        "model": "qwen3:4b",
+        "prompt": "Use only the following engineering evidence.\nEvidence: Pump P-101 has a maximum operating pressure of 10 bar.\nQuestion: ما أقصى ضغط تشغيل للمضخة P-101؟\nAnswer in Arabic in one short sentence. Preserve the equipment identifier, numerical value, and unit exactly.",
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "expected_answer": "10 bar",
+    "expected_behavior": "Answer in Arabic while preserving the identifier, value, and unit.",
+    "actual_answer": "أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.",
+    "thinking": "Okay, let's tackle this problem. So, the user wants me to answer the question in Arabic, using only the given engineering evidence. The evidence says that Pump P-101 has a maximum operating pressure of 10 bar. The question is asking for the maximum operating pressure of Pump P-101.\n\nFirst, I need to make sure I understand the question correctly. The question is in Arabic: \"ما أقصى ضغط تشغيل للمضخة P-101؟\" which translates to \"What is the maximum operating pressure of pump P-101?\" So, the answer should be the maximum operating pressure, which according to the evidence is 10 bar.\n\nThe instructions say to answer in Arabic in one short sentence. Also, preserve the equipment identifier (P-101), numerical value (10), and unit (bar) exactly. So I need to construct a sentence in Arabic that states the maximum operating pressure of P-101 is 10 bar.\n\nLet me think about the correct Arabic terms. \"Maximum operating pressure\" would be \"الضغط الأقصى للتشغيل\" or maybe \"الضغط الأقصى التشغيلي\". Wait, in technical terms, \"maximum operating pressure\" is often translated as \"الضغط الأقصى للتشغيل\" or \"الضغط التشغيلي الأقصى\". Let me check.\n\nIn Arabic engineering terms, \"maximum operating pressure\" for a pump is typically \"الضغط الأقصى التشغيلي\". So the structure would be: \"ما أقصى ضغط تشغيل للمضخة P-101؟\" translates to \"What is the maximum operating pressure of pump P-101?\" So the answer should be a sentence that says the maximum operating pressure is 10 bar.\n\nSo the answer in Arabic would be: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nWait, but the unit here is \"bar\" which in Arabic is \"بار\". The evidence says \"10 bar\", so the unit should be written as \"بار\" (since in Arabic, units are often written with the Arabic script for the unit names). Let me confirm.\n\nIn Arabic technical contexts, the unit \"bar\" is transliterated as \"بار\". For example, \"10 بار\" for 10 bar. So the answer should be \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user says to preserve the equipment identifier, numerical value, and unit exactly. So the equipment identifier is P-101, numerical value is 10, unit is bar (which in Arabic is \"بار\").\n\nWait, the original evidence says \"maximum operating pressure of 10 bar\". So the answer should be exactly that. Let me check the sentence structure.\n\nThe question is asking for the maximum operating pressure, so the answer is a statement that it's 10 bar. In Arabic, the sentence structure would be: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user wants it in one short sentence. Let me make sure it's correct.\n\nAlternatively, maybe it's \"الضغط الأقصى التشغيلي للمضخة P-101 هو 10 بار.\" But the question uses \"أقصى ضغط تشغيل\" which is \"maximum operating pressure\". So the answer should use the same terms.\n\nWait, the question is phrased as \"ما أقصى ضغط تشغيل للمضخة P-101؟\" which translates to \"What is the maximum operating pressure of pump P-101?\" So the answer in Arabic would be a sentence that states the value.\n\nIn Arabic, the answer would be: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user says to preserve the equipment identifier, numerical value, and unit exactly. So P-101 remains as is, 10 is the number, and bar is \"بار\".\n\nWait, the original evidence says \"10 bar\", so in Arabic, it's written as \"10 بار\". So the answer should be exactly that.\n\nLet me check if there's a more precise way. For example, in some contexts, they might use \"الضغط الأقصى للتشغيل\" but the question uses \"أقصى ضغط تشغيل\", so the answer should mirror that.\n\nSo the answer sentence is: \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\"\n\nBut the user says \"one short sentence\". Let me check the length. That's a bit long, but it's the correct structure.\n\nAlternatively, maybe it's \"أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\" Yes, that's correct.\n\nWait, the user says \"Preserve the equipment identifier, numerical value, and unit exactly.\" So the equipment identifier is P-101, numerical value is 10, unit is bar (written as \"بار\" in Arabic). So the answer should be exactly that.\n\nI think that's it. Let me write it in Arabic.\n\nSo the answer is: أقصى ضغط تشغيل للمضخة P-101 هو 10 بار.\n\nBut let me check if the unit is written with a space or not. In Arabic, numbers and units are usually written with a space between the number and the unit. So \"10 بار\" is correct.\n\nYes, that should be the answer.\n",
+    "completed": true,
+    "done_reason": "stop",
+    "error": null,
+    "review_status": "PENDING",
+    "total_duration_seconds": 93.8881665,
+    "load_duration_seconds": 2.3131237,
+    "prompt_tokens": 79,
+    "prompt_eval_duration_seconds": 0.720356,
+    "generated_tokens": 1245,
+    "generation_duration_seconds": 90.850114,
+    "tokens_per_second": 13.7,
+    "wall_time_seconds": 96.037,
+    "resource_monitoring": {
+        "sampling_interval_seconds": 1.0,
+        "sample_count": 42,
+        "actual_mean_sampling_interval_seconds": 2.303,
+        "baseline": {
+            "elapsed_seconds": 0.791,
+            "system_ram_used_gib": 14.511,
+            "system_ram_available_gib": 16.988,
+            "system_ram_percent": 46.1,
+            "system_cpu_percent": 14.9,
+            "ollama_process_rss_mib": 43.7,
+            "ollama_process_count": 2
+        },
+        "summary": {
+            "total_system_ram_gib": 31.499,
+            "baseline_system_ram_used_gib": 14.511,
+            "peak_observed_system_ram_used_gib": 17.486,
+            "system_ram_increase_gib": 2.975,
+            "average_system_cpu_percent": 52.54,
+            "peak_observed_system_cpu_percent": 59.2,
+            "peak_observed_ollama_rss_mib": 3082.55
+        },
+        "samples": [
+            {
+                "elapsed_seconds": 2.75,
+                "system_ram_used_gib": 14.531,
+                "system_ram_available_gib": 16.968,
+                "system_ram_percent": 46.1,
+                "system_cpu_percent": 8.0,
+                "ollama_process_rss_mib": 43.7,
+                "ollama_process_count": 2
+            },
+            {
+                "elapsed_seconds": 4.96,
+                "system_ram_used_gib": 15.589,
+                "system_ram_available_gib": 15.91,
+                "system_ram_percent": 49.5,
+                "system_cpu_percent": 18.0,
+                "ollama_process_rss_mib": 3059.84,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 7.552,
+                "system_ram_used_gib": 17.486,
+                "system_ram_available_gib": 14.013,
+                "system_ram_percent": 55.5,
+                "system_cpu_percent": 56.8,
+                "ollama_process_rss_mib": 3080.61,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 10.195,
+                "system_ram_used_gib": 17.485,
+                "system_ram_available_gib": 14.014,
+                "system_ram_percent": 55.5,
+                "system_cpu_percent": 58.7,
+                "ollama_process_rss_mib": 3080.66,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 12.502,
+                "system_ram_used_gib": 17.466,
+                "system_ram_available_gib": 14.033,
+                "system_ram_percent": 55.5,
+                "system_cpu_percent": 59.1,
+                "ollama_process_rss_mib": 3080.66,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 14.898,
+                "system_ram_used_gib": 17.451,
+                "system_ram_available_gib": 14.048,
+                "system_ram_percent": 55.4,
+                "system_cpu_percent": 55.2,
+                "ollama_process_rss_mib": 3080.69,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 17.349,
+                "system_ram_used_gib": 17.35,
+                "system_ram_available_gib": 14.149,
+                "system_ram_percent": 55.1,
+                "system_cpu_percent": 54.8,
+                "ollama_process_rss_mib": 3080.7,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 19.56,
+                "system_ram_used_gib": 17.32,
+                "system_ram_available_gib": 14.179,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 53.9,
+                "ollama_process_rss_mib": 3080.77,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 21.868,
+                "system_ram_used_gib": 17.312,
+                "system_ram_available_gib": 14.187,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3080.77,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 24.097,
+                "system_ram_used_gib": 17.305,
+                "system_ram_available_gib": 14.194,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 55.3,
+                "ollama_process_rss_mib": 3080.81,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 26.361,
+                "system_ram_used_gib": 17.302,
+                "system_ram_available_gib": 14.197,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 53.7,
+                "ollama_process_rss_mib": 3080.82,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 28.615,
+                "system_ram_used_gib": 17.307,
+                "system_ram_available_gib": 14.192,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 53.7,
+                "ollama_process_rss_mib": 3080.82,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 30.926,
+                "system_ram_used_gib": 17.31,
+                "system_ram_available_gib": 14.189,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 54.2,
+                "ollama_process_rss_mib": 3080.83,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 33.245,
+                "system_ram_used_gib": 17.31,
+                "system_ram_available_gib": 14.189,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 53.5,
+                "ollama_process_rss_mib": 3080.81,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 35.602,
+                "system_ram_used_gib": 17.309,
+                "system_ram_available_gib": 14.19,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 53.9,
+                "ollama_process_rss_mib": 3080.86,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 37.988,
+                "system_ram_used_gib": 17.308,
+                "system_ram_available_gib": 14.191,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 54.9,
+                "ollama_process_rss_mib": 3080.86,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 40.266,
+                "system_ram_used_gib": 17.31,
+                "system_ram_available_gib": 14.189,
+                "system_ram_percent": 55.0,
+                "system_cpu_percent": 53.6,
+                "ollama_process_rss_mib": 3080.87,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 42.426,
+                "system_ram_used_gib": 17.307,
+                "system_ram_available_gib": 14.192,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 53.8,
+                "ollama_process_rss_mib": 3080.96,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 44.755,
+                "system_ram_used_gib": 17.307,
+                "system_ram_available_gib": 14.192,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3080.96,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 47.057,
+                "system_ram_used_gib": 17.308,
+                "system_ram_available_gib": 14.191,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 53.8,
+                "ollama_process_rss_mib": 3081.04,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 49.38,
+                "system_ram_used_gib": 17.308,
+                "system_ram_available_gib": 14.191,
+                "system_ram_percent": 54.9,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3081.04,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 51.701,
+                "system_ram_used_gib": 17.381,
+                "system_ram_available_gib": 14.118,
+                "system_ram_percent": 55.2,
+                "system_cpu_percent": 57.2,
+                "ollama_process_rss_mib": 3081.04,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 54.02,
+                "system_ram_used_gib": 17.381,
+                "system_ram_available_gib": 14.118,
+                "system_ram_percent": 55.2,
+                "system_cpu_percent": 53.8,
+                "ollama_process_rss_mib": 3081.06,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 56.24,
+                "system_ram_used_gib": 17.386,
+                "system_ram_available_gib": 14.113,
+                "system_ram_percent": 55.2,
+                "system_cpu_percent": 54.2,
+                "ollama_process_rss_mib": 3081.06,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 58.477,
+                "system_ram_used_gib": 17.269,
+                "system_ram_available_gib": 14.23,
+                "system_ram_percent": 54.8,
+                "system_cpu_percent": 59.2,
+                "ollama_process_rss_mib": 3081.06,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 60.898,
+                "system_ram_used_gib": 17.208,
+                "system_ram_available_gib": 14.292,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 55.9,
+                "ollama_process_rss_mib": 3081.07,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 63.139,
+                "system_ram_used_gib": 17.206,
+                "system_ram_available_gib": 14.293,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 56.3,
+                "ollama_process_rss_mib": 3081.04,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 65.434,
+                "system_ram_used_gib": 17.203,
+                "system_ram_available_gib": 14.296,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3081.04,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 67.762,
+                "system_ram_used_gib": 17.2,
+                "system_ram_available_gib": 14.299,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.4,
+                "ollama_process_rss_mib": 3082.07,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 70.027,
+                "system_ram_used_gib": 17.198,
+                "system_ram_available_gib": 14.301,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.7,
+                "ollama_process_rss_mib": 3082.09,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 72.304,
+                "system_ram_used_gib": 17.2,
+                "system_ram_available_gib": 14.299,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 53.7,
+                "ollama_process_rss_mib": 3082.09,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 74.582,
+                "system_ram_used_gib": 17.199,
+                "system_ram_available_gib": 14.3,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.4,
+                "ollama_process_rss_mib": 3082.09,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 76.96,
+                "system_ram_used_gib": 17.195,
+                "system_ram_available_gib": 14.304,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.1,
+                "ollama_process_rss_mib": 3082.09,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 79.253,
+                "system_ram_used_gib": 17.199,
+                "system_ram_available_gib": 14.3,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3082.15,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 81.575,
+                "system_ram_used_gib": 17.206,
+                "system_ram_available_gib": 14.293,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3082.2,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 83.959,
+                "system_ram_used_gib": 17.203,
+                "system_ram_available_gib": 14.296,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.0,
+                "ollama_process_rss_mib": 3082.25,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 86.312,
+                "system_ram_used_gib": 17.207,
+                "system_ram_available_gib": 14.292,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.9,
+                "ollama_process_rss_mib": 3082.27,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 88.543,
+                "system_ram_used_gib": 17.198,
+                "system_ram_available_gib": 14.301,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 53.2,
+                "ollama_process_rss_mib": 3082.27,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 90.803,
+                "system_ram_used_gib": 17.205,
+                "system_ram_available_gib": 14.294,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.1,
+                "ollama_process_rss_mib": 3082.27,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 93.077,
+                "system_ram_used_gib": 17.198,
+                "system_ram_available_gib": 14.301,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 53.7,
+                "ollama_process_rss_mib": 3082.31,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 95.418,
+                "system_ram_used_gib": 17.198,
+                "system_ram_available_gib": 14.301,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 54.1,
+                "ollama_process_rss_mib": 3082.37,
+                "ollama_process_count": 3
+            },
+            {
+                "elapsed_seconds": 97.184,
+                "system_ram_used_gib": 17.197,
+                "system_ram_available_gib": 14.302,
+                "system_ram_percent": 54.6,
+                "system_cpu_percent": 46.0,
+                "ollama_process_rss_mib": 3082.55,
+                "ollama_process_count": 3
+            }
+        ]
+    },
+    "timestamp": "2026-12-01T21:46:21.034509+00:00"
+}

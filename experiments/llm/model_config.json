@@ -1,0 +1,87 @@
+
+{
+    "project": "EngiRAG",
+    "sprint": "Sprint 1",
+    "task_id": "S1-13",
+    "module": "M5 - Answering Module",
+    "owner": "Student 4",
+    "configuration_version": "0.1",
+    "configuration_status": "Experimental",
+    "runtime": {
+        "name": "Ollama",
+        "version": "0.40.19",
+        "execution_mode": "Local",
+        "base_url": "http://localhost:11434",
+        "generation_endpoint": "/api/generate",
+        "runner": "llamacpp"
+    },
+    "model": {
+        "name": "qwen3:4b",
+        "model_id": "359d7dd4bcda",
+        "architecture": "qwen3",
+        "parameter_count": "4.0B",
+        "quantization": "Q4_K_M",
+        "license": "Apache 2.0",
+        "reported_download_size_gb": 2.5,
+        "reported_loaded_size_gb": 3.2,
+        "execution_device": "CPU"
+    },
+    "generation_configuration": {
+        "stream": false,
+        "think": true,
+        "keep_alive": "10m",
+        "options": {
+            "temperature": 0,
+            "num_ctx": 4096,
+            "num_predict": 2048
+        }
+    },
+    "experiment_configuration": {
+        "http_socket_timeout_seconds": 1200,
+        "execution_strategy": "Sequential",
+        "evidence_source": "Synthetic engineering evidence",
+        "evaluation_method": "Manual answer inspection",
+        "test_cases": [
+            "LLM-01",
+            "LLM-02",
+            "LLM-03",
+            "LLM-04",
+            "LLM-05"
+        ]
+    },
+    "resource_monitoring": {
+        "library": "psutil",
+        "version": "7.2.2",
+        "configured_wait_interval_seconds": 1.0,
+        "monitored_process_name_patterns": [
+            "ollama",
+            "llama-server"
+        ],
+        "metrics": [
+            "System RAM usage",
+            "System CPU utilization",
+            "Process RSS",
+            "Actual sampling interval"
+        ]
+    },
+    "feasibility_assessment": {
+        "decision": "FEASIBLE_WITH_LIMITATIONS",
+        "decision_status": "Preliminary",
+        "tested_physical_ram_gb": 32,
+        "usable_system_ram_gib": 31.499,
+        "baseline_16gb_verified": false,
+        "full_rag_pipeline_verified": false,
+        "production_configuration_approved": false,
+        "peer_review_status": "PENDING",
+        "known_limitations": [
+            "High response latency in the tested Arabic scenario.",
+            "Excessive reasoning token generation.",
+            "Exact unit notation is not always preserved.",
+            "Thinking-disabled attempts produced incomplete responses.",
+            "Resource measurements represent observed samples rather than absolute peaks.",
+            "Summed process RSS may include shared memory.",
+            "GPU utilization and time to first token were not measured automatically.",
+            "Evaluation is limited to a small synthetic test set."
+        ]
+    }
+}
